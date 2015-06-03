@@ -4,4 +4,4 @@ This project is about creating analytical graphics to explore patterns in solar 
 
 Along the way, a range of analytical charts and tables are created and then presented using Shiny apps.
 
-Constructive ideas and collaboration is welcome  
+Constructive ideas and spontaneous collaboration are welcome  
